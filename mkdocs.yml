@@ -1,0 +1,13 @@
+site_name: DevOps Course 2026
+site_description: Документация по курсу «Инструменты DevOps»
+site_author: Со Артем Алексеевич
+theme:
+  name: material
+  language: ru
+nav:
+  - Главная: index.md
+  - Настройка окружения: setup.md
+  - CI и проверки: ci.md
+markdown_extensions:
+  - admonition
+  - codehilite
